@@ -20,12 +20,15 @@ p { line-height: 1.6; }
 
 /* HERO */
 .hero {
-  background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
-              url("https://images.unsplash.com/photo-1529156069898-49953e39b3ac") center/cover no-repeat;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url("../images/gettyimages-1268134114-612x612.jpg") center top no-repeat;
+  background-size: 100% auto; /* full width, height adjusts automatically */
   color: white;
-  padding: 140px 20px;
+  padding: 180px 20px; /* increased from 140px to 180px */
   text-shadow: 0 2px 10px rgba(0,0,0,0.5);
 }
+
+
 .hero h1 { font-size: 3.5rem; margin-bottom: 15px; }
 .hero p.lead { font-size: 1.5rem; }
 
@@ -42,6 +45,21 @@ p { line-height: 1.6; }
 /* SOCIAL MEDIA */
 .social-card { transition: transform 0.3s; }
 .social-card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
+
+/* VIDEO SECTION */
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+.video-container iframe {
+  position: absolute;
+  top:0; left:0;
+  width:100%; height:100%;
+}
 
 /* FOOTER */
 footer { background: #1e3c72; color: white; }
@@ -60,8 +78,17 @@ footer { background: #1e3c72; color: white; }
 <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
   <div class="container">
     <a class="navbar-brand fw-bold" href="#">DUHIGURE MU MIRYANGO</a>
-    <div class="ms-auto">
-      <a href="system.html" class="btn btn-success">Enter System</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse ms-auto" id="navbarMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link text-white" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#how-it-works">How It Works</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#video">Video</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#social">Social</a></li>
+        <li class="nav-item"><a href="system.html" class="btn btn-success ms-3">Enter System</a></li>
+      </ul>
     </div>
   </div>
 </nav>
@@ -74,7 +101,7 @@ footer { background: #1e3c72; color: white; }
 </section>
 
 <!-- ABOUT -->
-<section class="section bg-light">
+<section class="section bg-light" id="about">
   <div class="container">
     <h2 class="text-center mb-4">About the Program</h2>
     <p class="text-center mx-auto" style="max-width:800px;">
@@ -85,7 +112,7 @@ footer { background: #1e3c72; color: white; }
 </section>
 
 <!-- HOW IT WORKS -->
-<section class="section">
+<section class="section" id="how-it-works">
   <div class="container">
     <h2 class="text-center mb-5">How It Works</h2>
     <div class="row g-4 justify-content-center">
@@ -114,26 +141,50 @@ footer { background: #1e3c72; color: white; }
   </div>
 </section>
 
+<!-- VIDEO SECTION -->
+<section class="section bg-light" id="video">
+  <div class="container">
+    <h2 class="text-center mb-4">Watch Our Video</h2>
+    <div class="video-container mx-auto">
+      <iframe src="https://www.youtube.com/embed/cg3d9e0ZRlg" title="DUHIGURE Video" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
 <!-- SOCIAL MEDIA -->
-<section class="section bg-light">
+<section class="section bg-light" id="social">
   <div class="container">
     <h2 class="text-center mb-4">Stay Connected</h2>
     <div class="row g-4 justify-content-center">
+      
+      <!-- Facebook Feed -->
       <div class="col-md-6">
         <div class="social-card bg-white p-4 rounded shadow text-center">
           <h5 class="mb-3"><i class="fab fa-facebook text-primary"></i> Facebook</h5>
-          <div id="fb-root"></div>
-          <div class="fb-page"
-               data-href="https://www.facebook.com/profile.php?id=61585337489067"
-               data-tabs="timeline"
-               data-height="400"
-               data-small-header="false"
-               data-adapt-container-width="true"
-               data-hide-cover="false"
-               data-show-facepile="true">
+          <div style="overflow:auto; max-height:400px;">
+            <iframe 
+              src="https://www.facebook.com/plugins/page.php?
+              href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php?id=61585337489067&
+              tabs=timeline&
+              width=500&
+              height=400&
+              small_header=false&
+              adapt_container_width=true&
+              hide_cover=false&
+              show_facepile=true&appId"
+              width="100%" 
+              height="400" 
+              style="border:none;overflow:hidden;" 
+              scrolling="yes" 
+              frameborder="0" 
+              allowfullscreen="true"
+              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+            </iframe>
           </div>
         </div>
       </div>
+
+      <!-- Twitter Feed -->
       <div class="col-md-6">
         <div class="social-card bg-white p-4 rounded shadow text-center">
           <h5 class="mb-3"><i class="fab fa-twitter text-info"></i> Twitter / X</h5>
@@ -143,9 +194,16 @@ footer { background: #1e3c72; color: white; }
           </a>
         </div>
       </div>
+
     </div>
   </div>
 </section>
+
+<!-- Facebook & Twitter SDKs -->
+<script async defer crossorigin="anonymous"
+  src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v15.0"></script>
+<script async src="https://platform.twitter.com/widgets.js"></script>
+
 
 <!-- FOOTER -->
 <footer class="text-center p-4">
