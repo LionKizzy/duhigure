@@ -1,20 +1,20 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: duhigure
+  name: k8s-deployment
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: duhigure
+      app: k8s-app
   template:
     metadata:
       labels:
-        app: duhigure
+        app: k8s-app
     spec:
       containers:
-        - name: duhigure
-          image: duhigure:latest
-          imagePullPolicy: Never
-          ports:
-            - containerPort: 8080
+      - name: k8s-container
+        image: k8s:latest
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 3000  # <-- must match your Node.js app port

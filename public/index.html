@@ -6,47 +6,55 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
 <style>
 /* GENERAL STYLES */
-body { font-family: 'Segoe UI', sans-serif; scroll-behavior: smooth; }
-.section { padding: 70px 0; }
+body { font-family: 'Segoe UI', sans-serif; scroll-behavior: smooth; margin:0; padding:0; }
+.section { padding: 80px 0; }
 h2 { font-weight: 700; }
-p { line-height: 1.6; }
+p { line-height: 1.7; color: #444; }
 
 /* NAVBAR */
-.navbar { background: #1e3c72; }
-.navbar .btn-success { background: #2a5298; border: none; }
-.navbar .btn-success:hover { background: #1e3c72; }
+.navbar { background: #3b82f6; }
+.navbar .btn-custom { background: #1e40af; border: none; }
+.navbar .btn-custom:hover { background: #1e3a8a; }
 
 /* HERO */
 .hero {
-  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
-              url("../images/gettyimages-1268134114-612x612.jpg") center center no-repeat;
-  background-size: cover; /* ensures full coverage */
-  min-height: 500px;      /* adjust height */
-  color: white;
-  padding: 180px 20px;
-  text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+  background: linear-gradient(135deg, #3b82f6, #60a5fa);
+  min-height: 500px;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 100px 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
 }
-
-
-
-.hero h1 { font-size: 3.5rem; margin-bottom: 15px; }
-.hero p.lead { font-size: 1.5rem; }
+.hero-content {
+  max-width: 700px;
+}
+.hero h1 { font-size: 3.5rem; font-weight: 800; margin-bottom: 15px; }
+.hero p.lead { font-size: 1.5rem; margin-bottom: 10px; }
+.hero .cta-btn { margin-top: 20px; }
 
 /* HOW IT WORKS CARDS */
 .work-card {
   transition: transform 0.3s, box-shadow 0.3s;
-  border-radius: 15px;
-  padding: 30px;
-  background: white;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  border-radius: 20px;
+  padding: 35px;
+  background: #f1f5f9;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.1);
 }
-.work-card:hover { transform: translateY(-10px); box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
+.work-card:hover { transform: translateY(-12px); box-shadow: 0 12px 30px rgba(0,0,0,0.15); }
 
-/* SOCIAL MEDIA */
-.social-card { transition: transform 0.3s; }
-.social-card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
+/* SOCIAL MEDIA CARDS */
+.social-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-radius: 15px;
+}
+.social-card:hover { transform: translateY(-6px); box-shadow: 0 10px 22px rgba(0,0,0,0.12); }
 
 /* VIDEO SECTION */
 .video-container {
@@ -55,7 +63,7 @@ p { line-height: 1.6; }
   height: 0;
   overflow: hidden;
   border-radius: 15px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  box-shadow: 0 5px 22px rgba(0,0,0,0.12);
 }
 .video-container iframe {
   position: absolute;
@@ -64,7 +72,7 @@ p { line-height: 1.6; }
 }
 
 /* FOOTER */
-footer { background: #1e3c72; color: white; }
+footer { background: #3b82f6; color: #fff; font-weight: 500; padding: 20px; }
 
 /* RESPONSIVE */
 @media(max-width:768px){
@@ -85,30 +93,34 @@ footer { background: #1e3c72; color: white; }
     </button>
     <div class="collapse navbar-collapse ms-auto" id="navbarMenu">
       <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link text-white" href="#about">About</a></li>
-        <li class="nav-item"><a class="nav-link text-white" href="#how-it-works">How It Works</a></li>
-        <li class="nav-item"><a class="nav-link text-white" href="#video">Video</a></li>
-        <li class="nav-item"><a class="nav-link text-white" href="#social">Social</a></li>
-        <li class="nav-item"><a href="system.html" class="btn btn-success ms-3">Enter System</a></li>
+        <li class="nav-item"><a href="system.html" class="btn btn-custom ms-3">Enter Platform</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#about">About Us</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#how-it-works">How it works</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#video">Guide Video</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#social">Contact</a></li>
+        
       </ul>
     </div>
   </div>
 </nav>
 
 <!-- HERO SECTION -->
-<section class="hero text-center d-flex flex-column justify-content-center align-items-center">
-  <h1 class="display-4 fw-bold">DUHIGURE MU MIRYANGO</h1>
-  <p class="lead">Family-Level Performance Contract System</p>
-  <p class="mb-0">Kibungo Sector – Rwanda</p>
+<section class="hero">
+  <div class="hero-content">
+    <h1>DUHIGURE MU MIRYANGO</h1>
+    <p class="lead">Household Performance Contract Platform</p>
+    <p>Kibungo Sector – Rwanda</p>
+    <a href="system.html" class="btn btn-light btn-lg cta-btn">Enter System</a>
+  </div>
 </section>
 
 <!-- ABOUT -->
 <section class="section bg-light" id="about">
   <div class="container">
-    <h2 class="text-center mb-4">About the Program</h2>
+    <h2 class="text-center mb-4">Program Overview</h2>
     <p class="text-center mx-auto" style="max-width:800px;">
-      DUHIGURE MU MIRYANGO is a government-supported initiative aiming to improve
-      family welfare through structured performance contracts (Imihigo) at household level.
+      DUHIGURE MU MIRYANGO is a government-supported initiative that improves household welfare 
+      through structured performance agreements at the family level.
     </p>
   </div>
 </section>
@@ -121,22 +133,22 @@ footer { background: #1e3c72; color: white; }
       <div class="col-md-4">
         <div class="work-card text-center">
           <i class="fas fa-users fa-3x mb-3 text-primary"></i>
-          <h5 class="fw-bold mb-2">Register Family</h5>
-          <p>Each household is registered with full family details.</p>
+          <h5 class="fw-bold mb-2">Enroll Family</h5>
+          <p>Register each household with complete family details.</p>
         </div>
       </div>
       <div class="col-md-4">
         <div class="work-card text-center">
           <i class="fas fa-user-check fa-3x mb-3 text-success"></i>
           <h5 class="fw-bold mb-2">Add Members</h5>
-          <p>Every family member gets individual responsibilities.</p>
+          <p>Assign responsibilities to each family member individually.</p>
         </div>
       </div>
       <div class="col-md-4">
         <div class="work-card text-center">
           <i class="fas fa-chart-line fa-3x mb-3 text-warning"></i>
-          <h5 class="fw-bold mb-2">Track Imihigo</h5>
-          <p>Monitor progress and achievement of performance duties.</p>
+          <h5 class="fw-bold mb-2">Monitor Progress</h5>
+          <p>Track completion and performance of family duties.</p>
         </div>
       </div>
     </div>
@@ -146,7 +158,7 @@ footer { background: #1e3c72; color: white; }
 <!-- VIDEO SECTION -->
 <section class="section bg-light" id="video">
   <div class="container">
-    <h2 class="text-center mb-4">Watch Our Video</h2>
+    <h2 class="text-center mb-4">Watch Presentation</h2>
     <div class="video-container mx-auto">
       <iframe src="https://www.youtube.com/embed/cg3d9e0ZRlg" title="DUHIGURE Video" frameborder="0" allowfullscreen></iframe>
     </div>
@@ -158,22 +170,14 @@ footer { background: #1e3c72; color: white; }
   <div class="container">
     <h2 class="text-center mb-4">Stay Connected</h2>
     <div class="row g-4 justify-content-center">
-      
+
       <!-- Facebook Feed -->
       <div class="col-md-6">
         <div class="social-card bg-white p-4 rounded shadow text-center">
           <h5 class="mb-3"><i class="fab fa-facebook text-primary"></i> Facebook</h5>
           <div style="overflow:auto; max-height:400px;">
             <iframe 
-              src="https://www.facebook.com/plugins/page.php?
-              href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php?id=61585337489067&
-              tabs=timeline&
-              width=500&
-              height=400&
-              small_header=false&
-              adapt_container_width=true&
-              hide_cover=false&
-              show_facepile=true&appId"
+              src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php?id=61585337489067&tabs=timeline&width=500&height=400&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId"
               width="100%" 
               height="400" 
               style="border:none;overflow:hidden;" 
@@ -189,10 +193,10 @@ footer { background: #1e3c72; color: white; }
       <!-- Twitter Feed -->
       <div class="col-md-6">
         <div class="social-card bg-white p-4 rounded shadow text-center">
-          <h5 class="mb-3"><i class="fab fa-twitter text-info"></i> Twitter / X</h5>
+          <h5 class="mb-3"><i class="fab fa-twitter text-info"></i> X / Twitter</h5>
           <a class="twitter-timeline" data-height="400"
              href="https://x.com/tv_kj57966">
-             Tweets  DUHIGURE
+             Latest Updates
           </a>
         </div>
       </div>
@@ -201,20 +205,15 @@ footer { background: #1e3c72; color: white; }
   </div>
 </section>
 
-<!-- Facebook & Twitter SDKs -->
-<script async defer crossorigin="anonymous"
-  src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v15.0"></script>
+<!-- SDKs -->
+<script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v15.0"></script>
 <script async src="https://platform.twitter.com/widgets.js"></script>
-
 
 <!-- FOOTER -->
 <footer class="text-center p-4">
   © 2025 DUHIGURE MU MIRYANGO – Kibungo Sector
 </footer>
 
-<script async defer crossorigin="anonymous"
-  src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v15.0"></script>
-<script async src="https://platform.twitter.com/widgets.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
