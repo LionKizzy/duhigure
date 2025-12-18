@@ -15,5 +15,15 @@
     "cors": "^2.8.5",
     "express": "^5.2.1",
     "sqlite3": "^5.1.6"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LionKizzy/duhigure.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/LionKizzy/duhigure/issues"
+  },
+  "homepage": "https://github.com/LionKizzy/duhigure#readme",
+  "devDependencies": {}
 }

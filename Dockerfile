@@ -1,7 +1,16 @@
-FROM node:22-alpine
+# Dockerfile
+FROM node:20
+
 WORKDIR /app
-COPY package.json .
+
+# Copy package files first
+COPY package*.json ./
+
+# Install dependencies
 RUN npm install
+
+# Copy app code
 COPY . .
-EXPOSE 80
-CMD ["npm", "start"]
+
+EXPOSE 3000
+CMD ["node", "server.js"]

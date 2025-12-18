@@ -21,12 +21,14 @@ p { line-height: 1.6; }
 /* HERO */
 .hero {
   background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
-              url("../images/gettyimages-1268134114-612x612.jpg") center top no-repeat;
-  background-size: 100% auto; /* full width, height adjusts automatically */
+              url("../images/gettyimages-1268134114-612x612.jpg") center center no-repeat;
+  background-size: cover; /* ensures full coverage */
+  min-height: 500px;      /* adjust height */
   color: white;
-  padding: 180px 20px; /* increased from 140px to 180px */
+  padding: 180px 20px;
   text-shadow: 0 2px 10px rgba(0,0,0,0.5);
 }
+
 
 
 .hero h1 { font-size: 3.5rem; margin-bottom: 15px; }
@@ -77,7 +79,7 @@ footer { background: #1e3c72; color: white; }
 <!-- NAVBAR -->
 <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
   <div class="container">
-    <a class="navbar-brand fw-bold" href="#">DUHIGURE MU MIRYANGO</a>
+    <a class="navbar-brand fw-bold" href="#">DUHIGURE MU MURYANGO</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -190,7 +192,7 @@ footer { background: #1e3c72; color: white; }
           <h5 class="mb-3"><i class="fab fa-twitter text-info"></i> Twitter / X</h5>
           <a class="twitter-timeline" data-height="400"
              href="https://x.com/tv_kj57966">
-             Tweets by DUHIGURE
+             Tweets  DUHIGURE
           </a>
         </div>
       </div>
